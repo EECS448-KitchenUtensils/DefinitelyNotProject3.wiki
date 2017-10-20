@@ -7,3 +7,5 @@
   * POI database from ?
 * Backpacking tour (hit all of potential points of interest)
 * Programmable bot game
+* Four-player chess app
+  * Unity2D
