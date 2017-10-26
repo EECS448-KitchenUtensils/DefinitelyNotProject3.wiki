@@ -1,3 +1,3 @@
 # Potential platforms
 
-* .NET core + Postgresql
+* .NET core + Postgresql + Unity Client
