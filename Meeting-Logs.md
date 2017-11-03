@@ -9,3 +9,4 @@
 4. **Friday, October 29th:** Jack, Taylor, and Zane attended ACM HackNight. Design for game model mostly done. Unity client started.
 
 5. **Tuesday, October 31st: ** Met up in the evening at Jack's apartment and wrote code. All team members present.  Also fixed some design issues with the game model.
+6. **Thursday, November 2nd:** Met up at 8PM at Jack's. Mostly wrote code until roughly 11PM. Both the client and model are nearing the point where they can be integrated. That should happen tomorrow.
