@@ -4,3 +4,5 @@ UML:
 * Use case diagram:
 * Class diagram:
 * State diagram:
+
+Product and Sprint Backlogs were managed as Milestones in the issue tracker: [Milestones](https://github.com/EECS448-KitchenUtensils/DefinitelyNotProject3/milestones)
