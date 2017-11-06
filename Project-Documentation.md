@@ -6,3 +6,5 @@ UML:
 * State diagram:
 
 Product and Sprint Backlogs were managed as Milestones in the issue tracker: [Milestones](https://github.com/EECS448-KitchenUtensils/DefinitelyNotProject3/milestones)
+
+[Code documentation](https://people.eecs.ku.edu/~z919c483/eecs448-proj3-docs/html/)
