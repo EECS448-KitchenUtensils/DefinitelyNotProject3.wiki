@@ -16,3 +16,5 @@
    * Product and Sprint Backlogs need cleaned up
    * Gantt chart needs work
    * End of game detection needs finished
+### Project 4
+1. **Monday, November 6th:** Met in Lab to go over sprint retro. Planning for project 4 done.
