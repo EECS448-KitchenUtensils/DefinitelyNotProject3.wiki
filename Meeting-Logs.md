@@ -18,3 +18,5 @@
    * End of game detection needs finished
 ### Project 4
 1. **Monday, November 6th:** Met in Lab to go over sprint retro. Planning for project 4 done.
+2. **Monday, November 13th:** Met in class to discuss priorities and task assignments for the first half of the week
+3. **Tuesday, November 14th:** Met at Jack's apartment to work on rebooting the Unity project and getting the foundations of networking done.
