@@ -22,6 +22,12 @@ string Name
 ## Client.Player.Leave
 ### Description
 Announces a client's intention to leave a lobby and never come back
+## NetworkAdapter.Connected
+### Description
+Announces that the NetworkAdapter has established a connection to the server
+## NetworkAdapter.Disconnected
+### Description
+Announces that the NetworkAdapter has lost the connection to the server
 # Server Messages
 ## Server.Player.Join
 ### Description
