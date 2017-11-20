@@ -21,3 +21,4 @@
 2. **Monday, November 13th:** Met in class to discuss priorities and task assignments for the first half of the week
 3. **Tuesday, November 14th:** Met at Jack's apartment to work on rebooting the Unity project and getting the foundations of networking done.
 4. **Sunday, November 19th:** Met at Jack's to work on bug fixes, general issues and menu U.I. Began working on initial networking code.
+5. **Monday, November 20th:** Met in lab to discuss network architecture and assignments of tasks related to.
