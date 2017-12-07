@@ -1,16 +1,18 @@
 **Product Backlog:**
 
-**Code Documentation:**
+**Code Documentation:** [Client](https://people.eecs.ku.edu/~z919c483/eecs448-proj4-docs/client/html/) [Server](https://people.eecs.ku.edu/~z919c483/eecs448-proj4-docs/server/html/)
 
 **UML Diagrams:**
 * **State Diagram:**
 * **Use-case Diagram:**
-* **Class Diagram:**
+* **Class Diagram:** [Link to SVG](https://people.eecs.ku.edu/~z919c483/eecs448-proj4-docs/ClassDiagram.svg)
 
 **Bug List:** [Wiki Page](https://github.com/EECS448-KitchenUtensils/DefinitelyNotProject3/wiki/Known-Bugs)
 
-**User's Manual:**
+**User Manual:**
 
 **Deployment Plan:**
 
 **Maintenance Plan:**
+
+**Gantt Chart:**
