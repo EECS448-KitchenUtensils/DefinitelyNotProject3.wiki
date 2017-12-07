@@ -1,4 +1,4 @@
-**Product Backlog:** [Here](https://docs.google.com/spreadsheets/d/1AXgN2xloPQsYQvsZfingSvEdKJ817PDjuEXPlnXxsqM/edit?usp=sharing)
+**Product Backlog:** [Google Sheet](https://docs.google.com/spreadsheets/d/1AXgN2xloPQsYQvsZfingSvEdKJ817PDjuEXPlnXxsqM/edit?usp=sharing)
 
 **Code Documentation:** [Client](https://people.eecs.ku.edu/~z919c483/eecs448-proj4-docs/client/html/) [Server](https://people.eecs.ku.edu/~z919c483/eecs448-proj4-docs/server/html/)
 
