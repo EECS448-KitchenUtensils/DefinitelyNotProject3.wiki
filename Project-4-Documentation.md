@@ -7,7 +7,7 @@
 * **Use-case Diagram:**
 * **Class Diagram:**
 
-**Bug List:**
+**Bug List:** [Wiki Page](https://github.com/EECS448-KitchenUtensils/DefinitelyNotProject3/wiki/Known-Bugs)
 
 **User's Manual:**
 
