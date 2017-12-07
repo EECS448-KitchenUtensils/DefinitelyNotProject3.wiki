@@ -10,7 +10,7 @@ There are no known bugs that are specific to local mode.
 
 **Severity:** Extreme, Network play is effectively broken by this.
 
-**Difficulty to fix:** Easy
+**Difficulty to fix:** Medium. This will require more tests and a bit of time with the debugger.
 
 ### Client doesn't shutdown connections gracefully
 
