@@ -15,4 +15,4 @@
 
 **Maintenance Plan:** [Google Doc](https://docs.google.com/document/d/1yj-HHIbX_9eIN4bhX9BepvSFEwIZJT5ue9EbBHitWqQ/edit?usp=sharing)
 
-**Gantt Chart:** [SVG}(https://people.eecs.ku.edu/~z919c483/eecs448-proj4-docs/Project4GanttChart.svg)
+**Gantt Chart:** [SVG](https://people.eecs.ku.edu/~z919c483/eecs448-proj4-docs/Project4GanttChart.svg)
