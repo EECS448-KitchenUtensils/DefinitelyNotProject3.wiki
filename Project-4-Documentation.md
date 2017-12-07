@@ -9,10 +9,10 @@
 
 **Bug List:** [Wiki Page](https://github.com/EECS448-KitchenUtensils/DefinitelyNotProject3/wiki/Known-Bugs)
 
-**User Manual:**
+**User Manual:** 
 
 **Deployment Plan:**
 
-**Maintenance Plan:**
+**Maintenance Plan:** [Google Doc](https://docs.google.com/document/d/1yj-HHIbX_9eIN4bhX9BepvSFEwIZJT5ue9EbBHitWqQ/edit?usp=sharing)
 
 **Gantt Chart:**
