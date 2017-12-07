@@ -9,9 +9,9 @@
 
 **Bug List:** [Wiki Page](https://github.com/EECS448-KitchenUtensils/DefinitelyNotProject3/wiki/Known-Bugs)
 
-**User Manual:** 
+**User Manual:** [PDF](https://people.eecs.ku.edu/~a810a937/docs/CHESSx4Manual.pdf)
 
-**Deployment Plan:**
+**Deployment Plan:** [PDF](https://people.eecs.ku.edu/~a810a937/docs/CHESSx4Deployment.pdf)
 
 **Maintenance Plan:** [Google Doc](https://docs.google.com/document/d/1yj-HHIbX_9eIN4bhX9BepvSFEwIZJT5ue9EbBHitWqQ/edit?usp=sharing)
 
